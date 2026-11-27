@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://n743d80861av"
+path="res://.godot/imported/ambulance_0.png-94c55649cf5a0e23d57b302fb1b55f5c.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "8fa2e771fb74ce0bd4942f13b0fb9a3c"
+}
+
+[deps]
+
+source_file="res://assets/models/cars/ambulance_0.png"
+dest_files=["res://.godot/imported/ambulance_0.png-94c55649cf5a0e23d57b302fb1b55f5c.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

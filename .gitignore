@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/builds/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Export artifacts
+*.apk
+*.ipa
+*.exe
+*.app
+
+# Logs
+*.log

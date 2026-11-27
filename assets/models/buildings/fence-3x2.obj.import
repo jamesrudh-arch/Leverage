@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cx6iv1x1j6iqj"
+path="res://.godot/imported/fence-3x2.obj-6f3ad5ab602963b25bd7b2dff0fa0742.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence-3x2.obj-6f3ad5ab602963b25bd7b2dff0fa0742.mesh"]
+
+source_file="res://assets/models/buildings/fence-3x2.obj"
+dest_files=["res://.godot/imported/fence-3x2.obj-6f3ad5ab602963b25bd7b2dff0fa0742.mesh", "res://.godot/imported/fence-3x2.obj-6f3ad5ab602963b25bd7b2dff0fa0742.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
